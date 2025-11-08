@@ -4,7 +4,7 @@ from ultralytics import YOLO
 model = YOLO('yolov8n.pt')
 
 
-cap = cv2.VideoCapture(0)
+cap = cv2.VideoCapture('test3.mp4l')
 if not cap:
     print('Camera not found')
     exit()
